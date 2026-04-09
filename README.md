@@ -71,7 +71,7 @@ São desenhados retângulos ao redor dos objetos detectados.
 
 ```
 📁 projeto
- ┣ 📄 main.py
+ ┣ 📄 index.py
  ┣ 📄 imagem_mouse.png
  ┣ 📄 imagem_controle.png
  ┣ 📄 imagem_mouse_controle.jpeg
@@ -85,7 +85,7 @@ São desenhados retângulos ao redor dos objetos detectados.
 1. Clone o repositório:
 
 ```bash
-git clone https://github.com/seu-usuario/seu-repositorio.git
+git clone https://github.com/pedro-igor-pitl/Computer-Vision-Identifica-o-Mouse-Controle.git
 ```
 
 2. Instale as dependências:
@@ -97,7 +97,7 @@ pip install opencv-python numpy matplotlib
 3. Execute o projeto:
 
 ```bash
-python main.py
+python index.py
 ```
 
 ---
